@@ -231,3 +231,10 @@ h1.big { display: none; }
   .hero-wrap .hero-title { font-size: 30px; }
 }
 @media (max-width: 400px) { .hero-wrap .hero-title { font-size: 25px; } }
+
+/* 프로젝트 시연 캡처 */
+.shots { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 18px; }
+.shots figure { margin: 0; }
+.shots img { width: 100%; aspect-ratio: 1.457; object-fit: cover; border: 1px solid var(--line); border-radius: 10px; display: block; }
+.shots figcaption { font-size: 13px; color: var(--muted); margin-top: 6px; }
+@media (max-width: 767px) { .shots { grid-template-columns: 1fr; } }
