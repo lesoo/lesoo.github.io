@@ -40,7 +40,7 @@ B2B 솔루션 핵심 기능 전담 개발 및 데이터 기반 서비스 고도�
 
 `Python` `LangGraph` `Chroma` `LightGBM` `scikit-learn` `MySQL(RDS)` `AWS(EC2·RDS·S3)` `Docker` `FastAPI` `OpenAI API` `Redis` `React`
 
-<img src="images/borderless-chat.jpg" width="49%" alt="AI 챗봇 답변 화면"> <img src="images/borderless-report.jpg" width="49%" alt="리포트 열람 화면">
+<img src="images/borderless-chat.gif" width="49%" alt="AI 챗봇 시연"> <img src="images/borderless-report.gif" width="49%" alt="리포트 시연">
 
 ### 복지 에이전트 (Bokji Agent) - 근거 기반 복지 상담 챗봇
 2026.08 - 2026.09 · SK Networks Family AI Camp 33기 3·4차 프로젝트 (팀장, **PM**) · [GitHub](https://github.com/SKN33-3rd-3Team/bokji-agent)
@@ -58,7 +58,14 @@ B2B 솔루션 핵심 기능 전담 개발 및 데이터 기반 서비스 고도�
 <img src="images/bokji-chat.jpg" width="49%" alt="상담 대화 화면"> <img src="images/bokji-result.jpg" width="49%" alt="결과 카드 화면">
 
 ### Pilloud - 졸업작품
-동양미래대학교 컴퓨터소프트웨어공학과 졸업작품 (**PM**) · 졸업작품 경진대회 장려상
+동양미래대학교 컴퓨터소프트웨어공학과 졸업작품 (**PM**)
+
+3개월 · 4인 · 졸업작품 경진대회 장려상. 의약품 정보와 DUR 주의사항을 확인하고 알러지 성분·복용 약·지병을 등록하는 복약 정보 앱
+
+- PM · 기획 및 설계 · 백엔드 개발
+- 의약품 데이터 크롤링, 의약품 검색 기능 개발, API 정의서 작성
+
+`Java` `Spring` `JSP` `MySQL`
 
 ## Skills
 
